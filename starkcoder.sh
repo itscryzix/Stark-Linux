@@ -82,12 +82,11 @@ echo ""
 # ===== LOGO =====
 echo -e "${MAGENTA}"
 cat << "LOGO"
- █████╗ ████████╗██╗   ██╗██████╗  ██████╗      ██████╗██╗      ██████╗ ██╗   ██╗██████╗ 
-██╔══██╗╚══██╔══╝╚██╗ ██╔╝██╔══██╗██╔═══██╗    ██╔════╝██║     ██╔═══██╗██║   ██║██╔══██╗
-███████║   ██║    ╚████╔╝ ██████╔╝██║   ██║    ██║     ██║     ██║   ██║██║   ██║██║  ██║
-██╔══██║   ██║     ╚██╔╝  ██╔══██╗██║   ██║    ██║     ██║     ██║   ██║██║   ██║██║  ██║
-██║  ██║   ██║      ██║   ██║  ██║╚██████╔╝    ╚██████╗███████╗╚██████╔╝╚██████╔╝██████╔╝
-╚═╝  ╚═╝   ╚═╝      ╚═╝   ╚═╝  ╚═╝ ╚═════╝      ╚═════╝╚══════╝ ╚═════╝  ╚═════╝ ╚═════╝
+ ____ _____  _    ____  _  __   ____ ___  ____  _____ ____
+/ ___|_   _|/ \  |  _ \| |/ /  / ___/ _ \|  _ \| ____|  _ \
+\___ \ | | / _ \ | |_) | ' /  | |  | | | | | | |  _| | |_) |
+ ___) || |/ ___ \|  _ <| . \  | |__| |_| | |_| | |___|  _ <
+|____/ |_/_/   \_\_| \_\_|\_\  \____\___/|____/|_____|_| \_\
 LOGO
 echo -e "${RESET}"
 
@@ -111,10 +110,10 @@ printf "${CYAN}%-18s${RESET} %s\n" "IP:" "$IP"
 echo -e "${GRAY}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${RESET}"
 
 # ===== FOOTER =====
-echo -e "${GREEN}Support:${RESET}  support@Stark.cloud"
-echo -e "${GREEN}Discord:${RESET}  https://discord.gg/RTcr3gmQFr"
-echo -e "${GREEN}Website:${RESET}  https://Stark.cloud"
-echo -e "${MAGENTA}Stark Coder — Premium Hosting Experience 💎${RESET}"
+echo -e "${GREEN}Support:${RESET}  support@StarkCoder"
+echo -e "${GREEN}Discord:${RESET}  https://discord.gg/ufQGhpuCXu"
+echo -e "${GREEN}Website:${RESET}  https://www.starkcoder.bond"
+echo -e "${MAGENTA}Stark Cloud — Premium Hosting Experience 💎${RESET}"
 echo ""
 EOF
 
